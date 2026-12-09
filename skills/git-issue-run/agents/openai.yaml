@@ -1,0 +1,4 @@
+interface:
+  display_name: "Git Issue Run"
+  short_description: "按 issue 号分析、分级并执行 GitLab 任务"
+  default_prompt: "使用 $git-issue-run，分析并执行这个 GitLab issue。"

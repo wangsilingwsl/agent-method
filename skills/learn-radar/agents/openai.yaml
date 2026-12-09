@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 情报雷达"
+  short_description: "跟踪、核验并测试有价值的 AI 动态"
+  default_prompt: "使用 $learn-radar，为全栈开发者生成今天的重点 AI 情报简报，同时扫描中国和国际生态。"

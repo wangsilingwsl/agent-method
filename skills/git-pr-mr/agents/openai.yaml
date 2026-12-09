@@ -1,0 +1,4 @@
+interface:
+  display_name: "Git PR / MR"
+  short_description: "创建有验证证据的 GitHub PR 或 GitLab MR"
+  default_prompt: "使用 $git-pr-mr，准备并创建一个可供评审的 PR 或 MR。"

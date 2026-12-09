@@ -1,0 +1,3 @@
+interface:
+  display_name: "Work Machine Ops"
+  short_description: "Operate the company Ubuntu workstation securely over SSH"

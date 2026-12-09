@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bug 诊断"
+  short_description: "先确认根因与归属，再修复并回归"
+  default_prompt: "使用 $dev-debug，通过可复现信号诊断问题；先确认根因和故障归属，再决定是否修复。"

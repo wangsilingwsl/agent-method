@@ -1,0 +1,7 @@
+interface:
+  display_name: "Figma 前端还原"
+  short_description: "将 Figma 节点还原为已验证的前端代码"
+  default_prompt: "使用 $dev-figma，在当前前端项目中还原这个 Figma 节点。"
+
+policy:
+  allow_implicit_invocation: true

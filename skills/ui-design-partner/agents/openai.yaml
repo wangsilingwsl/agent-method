@@ -1,0 +1,7 @@
+interface:
+  display_name: "UI Design Partner"
+  short_description: "Scenario-led UI direction, prototypes, and visual regression"
+  brand_color: "#6366F1"
+  default_prompt: "Use $ui-design-partner to turn this product scenario into a coherent UI direction before implementation."
+policy:
+  allow_implicit_invocation: true

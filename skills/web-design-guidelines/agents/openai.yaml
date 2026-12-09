@@ -1,0 +1,7 @@
+interface:
+  display_name: "Web 界面规范审查"
+  short_description: "审查网页无障碍、交互和用户体验问题"
+  default_prompt: "使用 $web-design-guidelines，审查这个界面的无障碍和用户体验问题。"
+
+policy:
+  allow_implicit_invocation: false

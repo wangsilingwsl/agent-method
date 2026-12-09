@@ -1,0 +1,7 @@
+.DS_Store
+**/.DS_Store
+skills/ego-browser
+skills-archive/
+*.bak-*
+method/.backup-*
+skills/work-machine-ops/references/environment.md

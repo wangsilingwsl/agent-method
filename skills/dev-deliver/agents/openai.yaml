@@ -1,0 +1,7 @@
+interface:
+  display_name: "全栈功能交付"
+  short_description: "讨论、实现、验证并讲清全栈功能"
+  default_prompt: "使用 $dev-deliver，将这个功能从需求讨论推进到验证完成和技术交接。"
+
+policy:
+  allow_implicit_invocation: true

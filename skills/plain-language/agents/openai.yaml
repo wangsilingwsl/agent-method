@@ -1,0 +1,4 @@
+interface:
+  display_name: "大白话输出"
+  short_description: "把输出改用最简单、最常用的词，让人一看就懂"
+  default_prompt: "用 $plain-language 把下面的内容改成大白话。"
