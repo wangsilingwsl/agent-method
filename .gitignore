@@ -5,3 +5,4 @@ skills-archive/
 *.bak-*
 method/.backup-*
 skills/work-machine-ops/references/environment.md
+.skill-lock.json
